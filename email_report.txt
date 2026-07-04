@@ -1,0 +1,21 @@
+EMAIL EXTRACTION REPORT
+========================================
+
+Total Emails Found : 7
+Unique Emails      : 5
+
+Emails By Domain
+------------------------------
+
+codealpha.tech
+  - support@codealpha.tech
+
+college.edu
+  - professor@college.edu
+
+company.co.in
+  - hr@company.co.in
+
+gmail.com
+  - amruta123@gmail.com
+  - student@gmail.com
